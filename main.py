@@ -4,7 +4,6 @@ import os
 
 FILE = "habits.csv"
 
-# Se il file non esiste o è vuoto, crealo con le colonne
 if not os.path.exists(FILE) or os.path.getsize(FILE) == 0:
     df = pd.DataFrame(columns=["habit", "date", "completed"])
 else:
